@@ -1,0 +1,454 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+    <title>glovo</title>
+    <style>
+        .scrollbar-hide::-webkit-scrollbar {
+            display: none;
+        }
+
+        .scrollbar-hide {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+    </style>
+</head>
+
+<body class=" text-gray-900 ">
+    <header
+        class="flex items-center justify-between h-16 px-[10px] pt-[20px] pb-[30px] md:px-16 sticky top-0 z-10 md:bg-[#ffc042] bg-white">
+        <svg class="w-[100px] md:w-[171px]" viewBox="0 0 171 56" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <g>
+                <g class="">
+                    <path
+                        d="M41.641 18.6392C41.641 16.8276 43.0516 15.3779 44.9066 15.3779C46.7606 15.3779 48.2122 16.8276 48.2122 18.6392V52.335C48.2122 54.1867 46.7606 55.5963 44.9066 55.5963C43.0926 55.5963 41.641 54.1876 41.641 52.335V18.6392Z"
+                        fill="#009E81"></path>
+                    <path
+                        d="M0 36.4334V36.3125C0 25.6847 8.14298 16.6666 19.6317 16.6666C25.356 16.6666 29.1452 18.0353 32.612 20.5318C33.2567 21.0147 33.9825 21.9405 33.9825 23.2292C33.9825 25.0408 32.5309 26.5305 30.6769 26.5305C29.7899 26.5305 29.1452 26.1685 28.6206 25.7656C26.1619 23.994 23.501 22.7863 19.3894 22.7863C12.3757 22.7863 7.05383 28.946 7.05383 36.1924V36.3134C7.05383 44.1237 12.2135 49.8805 19.9941 49.8805C23.582 49.8805 26.8467 48.7537 29.1852 47.0221V39.8966H21.6469C20.0342 39.8966 18.6636 38.6489 18.6636 36.9982C18.6636 35.3876 20.0342 34.0598 21.6469 34.0598H32.2486C34.1437 34.0598 35.6344 35.5095 35.6344 37.4411V47.586C35.6344 49.4785 34.8685 50.8472 33.2968 51.8131C30.0312 53.9866 25.4762 55.9592 19.7519 55.9592C7.86068 55.9592 0 47.505 0 36.4334Z"
+                        fill="#009E81"></path>
+                    <path fill-rule="evenodd" clip-rule="evenodd"
+                        d="M53.3319 41.0234V41.1443C53.3319 49.2757 59.781 55.9592 68.5287 56.0001C77.3974 56.0001 83.9277 49.1966 83.9277 41.0643V40.9434C83.9277 32.7302 77.4776 26.0476 68.6498 26.0476C59.8621 26.0476 53.3319 32.8111 53.3319 41.0234ZM77.3574 41.0234V41.1443C77.3574 46.0953 73.9707 50.2024 68.6107 50.2434C63.491 50.2434 59.863 46.0563 59.863 41.0643V40.9434C59.863 35.9505 63.2488 31.8043 68.5296 31.8043C73.7294 31.8043 77.3574 35.9914 77.3574 41.0234Z"
+                        fill="#009E81"></path>
+                    <path
+                        d="M100.375 55.8783H100.052C98.2384 55.8783 97.0692 54.7515 96.3033 52.9799L86.7497 31.0795C86.7403 31.0512 86.7307 31.0226 86.721 30.9938L86.7202 30.9913C86.565 30.5286 86.3873 29.9987 86.3873 29.4689C86.3873 27.8583 87.8389 26.3286 89.6529 26.3286C91.4669 26.3286 92.3539 27.3753 92.9185 28.704L100.296 47.706L107.794 28.5831C108.277 27.4563 109.164 26.2886 110.898 26.2886C112.712 26.2886 114.123 27.6573 114.123 29.4289C114.123 30.0327 113.922 30.6766 113.76 30.9986L104.126 52.9799C103.358 54.6705 102.149 55.8783 100.375 55.8783Z"
+                        fill="#009E81"></path>
+                    <path fill-rule="evenodd" clip-rule="evenodd"
+                        d="M116.459 41.0234V41.1443C116.459 49.2757 122.949 55.9592 131.696 56.0001C140.565 56.0001 147.095 49.1966 147.095 41.0643V40.9434C147.095 32.7302 140.645 26.0476 131.818 26.0476C122.989 26.0476 116.459 32.8111 116.459 41.0234ZM140.525 41.0234V41.1443C140.525 46.0953 137.138 50.2024 131.778 50.2434C126.659 50.2434 123.031 46.0563 123.031 41.0643V40.9434C123.031 35.9505 126.417 31.8043 131.697 31.8043C136.897 31.8043 140.525 35.9914 140.525 41.0234Z"
+                        fill="#009E81"></path>
+                </g>
+                <g class="MainLogo_pintxo-logo__symbol__main--primary__eNpqf">
+                    <path fill-rule="evenodd" clip-rule="evenodd"
+                        d="M145.16 12.9232C145.16 5.79679 150.966 0 158.1 0C165.235 0 171.04 5.79679 171 12.9232C171 15.6206 170.194 18.2371 168.581 20.4516L168.259 20.9345L161.526 30.4355C161.526 30.4355 160.68 31.7642 158.906 31.7642H157.294C155.48 31.7642 154.674 30.4355 154.674 30.4355L147.941 20.9345L147.579 20.4516C146.007 18.2371 145.16 15.6206 145.16 12.9232ZM163.059 17.1903L163.421 16.7074C164.227 15.5797 164.671 14.2919 164.671 12.8832C164.671 9.25998 161.728 6.32158 158.1 6.32158C154.472 6.32158 151.53 9.25998 151.53 12.8832C151.53 14.2519 151.974 15.5806 152.78 16.7074L153.142 17.2303L158.1 24.1949L163.059 17.1903Z"
+                        fill="#FFCD1A"></path>
+                    <path
+                        d="M158.06 34.0187C156.004 34.0187 154.472 35.5884 154.472 37.561C154.472 39.4526 156.004 41.0232 158.02 41.0632C160.117 41.0632 161.648 39.4936 161.648 37.561V37.521C161.648 35.5884 160.117 34.0187 158.06 34.0187Z"
+                        fill="#FFCD1A"></path>
+                </g>
+            </g>
+        </svg>
+        <button
+            class="bg-[#017963]  text-white text-[10px] px-2 md:px-5 py-2 mt-[15px] rounded-full flex items-center gap-2 font-medium transition">
+            <i class="fa-regular fa-user"></i>
+            Login
+        </button>
+    </header>
+    <section class="relative bg-[#ffc042] overflow-hidden">
+        <div class="bg-[#ffc042] min-h-[400px] md:min-h-[800px] lg:min-h-[500px] relative">
+            <div class="grid grid-cols-1 lg:grid-cols-2 items-center">
+                <div class="hidden md:block pl-[70px] m-auto">
+                    <video autoplay loop muted playsinline>
+                        <source src="https://glovoapp.com/animations/address-container-animation.webm"
+                            type="video/webm">
+                    </video>
+                </div>
+                <div class="max-w-xl mx-auto text-center lg:text-left pt-[50px]">
+                    <h1 class="text-5xl md:text-6xl lg:text-[70px] font-extrabold text-black">
+                        Food delivery and more
+                    </h1>
+                    <p class="text-[20px] md:text-base lg:text-3xl text-gray-800 font-extrabold mt-8 mb-2">
+                        Groceries, shops, pharmacies, anything!
+                    </p>
+                    <div class="mt-6 w-full max-w-md mx-auto lg:mx-0 bg-white rounded-full py-[6px] px-[4px]">
+                        <div class="relative lg:hidden">
+                            <i
+                                class="fa-solid fa-location-dot absolute left-4 top-1/2 -translate-y-1/2 text-gray-400"></i>
+                            <input type="text" placeholder="What's your address?"
+                                class="w-full pl-10 pr-12 py-3 rounded-full text-gray-700 outline-none">
+                            <button
+                                class="absolute right-2 top-1/2 -translate-y-1/2 bg-[#e6f0ee] text-[#017963] w-10 h-10 rounded-full flex items-center justify-center">
+                                <i class="fa-solid fa-paper-plane"></i>
+                            </button>
+                        </div>
+                        <div class="hidden lg:flex items-center gap-3">
+                            <i class="fa-solid fa-location-dot text-gray-500"></i>
+                            <input type="text" placeholder="What's your address?"
+                                class="px-4 py-2 rounded-full text-gray-700 w-[260px] outline-none">
+                            <button class="bg-[#e6f0ee] text-[10px] text-[#017963] px-4 py-2 rounded-full font-medium">
+                                Use current location
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <img src="https://glovoapp.com/images/illustrations/hero-groceries.png"
+                class="absolute right-0 bottom-0 w-[500px] opacity-20 pointer-events-none hidden lg:block">
+            <div class="absolute bottom-0 left-0 w-full hidden md:block">
+                <svg viewBox="0 0 1440 120" class="w-full">
+                    <path fill="white"
+                        d="M0,64L60,69.3C120,75,240,85,360,85.3C480,85,600,75,720,64C840,53,960,43,1080,48C1200,53,1320,75,1380,85.3L1440,96V120H0Z">
+                    </path>
+                </svg>
+            </div>
+        </div>
+    </section>
+    <section class="bg-white pt-20 pb-24">
+        <div class="max-w-6xl mx-auto px-6 md:px-16">
+            <h2 class="text-3xl md:text-4xl font-bold text-center">
+                Top restaurants and more in Glovo
+            </h2>
+        </div>
+        <div class="mt-14
+              flex gap-6 overflow-x-auto scrollbar-hide px-6
+              lg:grid lg:grid-cols-4 lg:gap-16 lg:overflow-visible
+              max-w-6xl mx-auto">
+            <div class="flex-shrink-0 w-40 text-center relative">
+                <img src="https://glovo.dhmedia.io/image/customer-assets-glovo/countries/Stores/bghikwl7kiy5zyytrhp3"
+                    class="w-40 h-40 object-cover rounded-[40%] mx-auto">
+                <p
+                    class="font-medium mt-4 absolute md:top-32 top-30 left-7 text-[rgb(137,97,16)] bg-[rgb(249,239,220)] w-[100px] rounded">
+                    McDonald's</p>
+            </div>
+
+            <div class="flex-shrink-0 w-40 text-center relative">
+                <img src="https://glovo.dhmedia.io/image/customer-assets-glovo/countries/Stores/bjqayhyh0x0trsnujkfn"
+                    class="w-40 h-40 object-cover rounded-[40%] mx-auto">
+                <p
+                    class="font-medium mt-4 absolute md:top-32 top-30 left-12 text-[rgb(137,97,16)] bg-[rgb(249,239,220)] w-[60px] rounded">
+                    KFC</p>
+            </div>
+            <div class="flex-shrink-0 w-40 text-center relative">
+                <img src="https://glovo.dhmedia.io/image/customer-assets-glovo/countries/Stores/htnphwqorq4rl3zhcr1z"
+                    class="w-40 h-40 object-cover rounded-[40%] mx-auto">
+                <p
+                    class="font-medium mt-4 absolute md:top-32 top-30 left-8 text-[rgb(137,97,16)] bg-[rgb(249,239,220)] w-[100px] rounded">
+                    Burger King</p>
+            </div>
+            <div class="flex-shrink-0 w-40 text-center relative">
+                <img src="https://glovo.dhmedia.io/image/customer-assets-glovo/countries/Stores/hvpjrukzrzcx2fr7aivr"
+                    class="w-40 h-40 object-cover rounded-[40%] mx-auto">
+                <p
+                    class="font-medium mt-4 absolute md:top-32 top-30 left-10 text-[rgb(137,97,16)] bg-[rgb(249,239,220)] w-[80px] rounded">
+                    Carrefour</p>
+            </div>
+            <div class="flex-shrink-0 w-40 text-center relative">
+                <img src="https://glovo.dhmedia.io/image/customer-assets-glovo/countries/Stores/ytwytqxp9iracoscs2jf"
+                    class="w-40 h-40 object-cover rounded-[40%] mx-auto">
+                <p
+                    class="font-medium mt-4 absolute md:top-32 top-30 left-10 text-[rgb(137,97,16)] bg-[rgb(249,239,220)] w-[80px] rounded">
+                    Pizza Hut</p>
+            </div>
+            <div class="flex-shrink-0 w-40 text-center relative">
+                <img src="https://glovo.dhmedia.io/image/customer-assets-glovo/countries/Stores/igq1ghjtalh1hzzu3wx1.png"
+                    class="w-40 h-40 object-cover rounded-[40%] mx-auto">
+                <p
+                    class="font-medium mt-4 absolute md:top-32 top-30 left-8 text-[rgb(137,97,16)] bg-[rgb(249,239,220)] w-[90px] rounded">
+                    Papa John's</p>
+            </div>
+            <div class="flex-shrink-0 w-40 text-center relative">
+                <img src="https://glovo.dhmedia.io/image/customer-assets-glovo/countries/Stores/fgxofdbzk1n0mpxqfxwu"
+                    class="w-40 h-40 object-cover rounded-[40%] mx-auto">
+                <p
+                    class="font-medium mt-4 absolute md:top-32 top-30 left-10 text-[rgb(137,97,16)] bg-[rgb(249,239,220)] w-[80px] rounded">
+                    Subway</p>
+            </div>
+            <div class="flex-shrink-0 w-40 text-center relative">
+                <img src="https://glovo.dhmedia.io/image/customer-assets-glovo/countries/Stores/grdqndkujhpgjt88ionz"
+                    class="w-40 h-40 object-cover rounded-[40%] mx-auto">
+                <p
+                    class="font-medium mt-4 absolute md:top-32 top-30 left-10 text-[rgb(137,97,16)] bg-[rgb(249,239,220)] w-[80px] rounded">
+                    TacoBell</p>
+            </div>
+        </div>
+    </section>
+    <section class="bg-white px-6 text-center">
+        <h1 class="text-3xl md:text-4xl font-bold mb-14">
+            Anything delivered
+        </h1>
+        <div class="grid grid-cols-1 lg:grid-cols-3 gap-10 max-w-6xl mx-auto mb-14">
+            <div class="flex flex-col items-center text-center space-y-4">
+                <img src="../pictures/restaurants1.svg" alt="Restaurants" class="w-40 h-32 object-contain">
+
+                <p class="font-bold text-lg">Your city's top restaurants</p>
+
+                <div class="text-gray-600 text-sm leading-relaxed">
+                    With a great variety of restaurants you can order your favourite food or
+                    <mark class="bg-yellow-200 font-semibold px-1 rounded">
+                        <span>explore new restaurants nearby!</span>
+                    </mark>
+                </div>
+            </div>
+            <div class="flex flex-col items-center text-center space-y-4">
+                <img src="../pictures/delivery.svg" alt="Fast delivery" class="w-40 h-32 object-contain">
+
+                <p class="font-bold text-lg">Fast delivery</p>
+
+                <div class="text-gray-600 text-sm leading-relaxed">
+                    Like a flash! Order or send anything in your city and
+                    <mark class="bg-yellow-200 font-semibold px-1 rounded">
+                        <span>receive it in minutes</span>
+                    </mark>
+                </div>
+            </div>
+            <div class="flex flex-col items-center text-center space-y-4">
+                <img src="../pictures/groceries.svg" alt="Groceries" class="w-40 h-32 object-contain">
+                <p class="font-bold text-lg">Groceries delivery &amp; more</p>
+                <div class="text-gray-600 text-sm leading-relaxed">
+                    Find anything you need! From
+                    <mark class="bg-yellow-200 font-semibold px-1 rounded">
+                        <span>supermarkets to shops, pharmacies to florists</span>
+                    </mark>
+                    — if it's in your city order it and receive it.
+                </div>
+            </div>
+        </div>
+        <button class="bg-[#00a082] bg-white] text-white px-8 py-4 rounded-full font-semibold transition mb-10">
+            Explore stores around you
+        </button>
+    </section>
+    <section
+        class="bg-[url(https://glovoapp.com/_next/static/media/wave-desktop.aedd5c7f.svg)] bg-white py-18 px-6  no-repeat">
+        <div class="max-w-6xl mx-auto grid grid-cols-1  gap-16 ">
+            <div class="  items-center text-center space-y-6">
+                <div class="items-center space-y-4">
+                    <img src="../pictures/cities.svg" alt="Cities" class="w-36 h-36 mx-auto pt-10">
+                    <h2 class="text-3xl md:text-4xl font-bold">Top cities in Nigeria</h2>
+                    <div class="flex flex-wrap gap-3 justify-center ">
+                        <a href="/en/ng/lagos"><button class="px-5 py-2 rounded-full bg-white">Lagos</button></a>
+                        <a href="/en/ng/abuja"><button class="px-5 py-2  rounded-full bg-white">Abuja</button></a>
+                    </div>
+                </div>
+                <a href="/en/ng/map/cities"><button
+                        class="bg-[#00a082] bg-white] text-white px-6 py-3 rounded-full font-semibold transition">Browse
+                        all cities</button></a>
+            </div>
+            <div class=" items-center text-center space-y-6 ">
+                <h2 class="text-3xl md:text-4xl font-bold">
+                    Top categories
+                </h2>
+                <div class=" flex flex-wrap md:w-[400px] lg:w-[500px] xl:w-[800px] mx-auto gap-3 justify-center">
+                    <a href="#"><button class="px-4 py-2  rounded-full bg-white">Breakfast</button></a>
+                    <a href="#"><button class="px-4 py-2  rounded-full bg-white">Burgers</button></a>
+                    <a href="#"><button class="px-4 py-2  rounded-full bg-white">Healthy</button></a>
+                    <a href="#"><button class="px-4 py-2  rounded-full bg-white">Indian</button></a>
+                    <a href="#"><button class="px-4 py-2  rounded-full bg-white">Nigerian</button></a>
+                    <a href="#"><button class="px-4 py-2  rounded-full bg-white">Pastries</button></a>
+                    <a href="#"><button class="px-4 py-2  rounded-full bg-white">Pizza</button></a>
+                    <a href="#"><button class="px-4 py-2  rounded-full bg-white">Sushi</button></a>
+                </div>
+                <a href=""><button
+                        class="bg-[#00a082] bg-white] text-white px-6 py-3 rounded-full font-semibold transition">All categories</button></a>
+            </div>
+        </div>
+    </section>
+    <section class="bg-white">
+        <div class="max-w-6xl mx-auto px-6 z-2">
+            <div class="grid lg:grid-cols-2 items-center gap-16">
+                <div class="order-1 lg:order-2 flex justify-center">
+                    <img src="https://glovoapp.com/_next/static/media/download-app.2ab3fe41.png"
+                        alt="Download app preview" class="w-full max-w-md">
+                </div>
+                <div class="flex flex-col justify-center items-center text-center order-2 lg:order-1 min-h-[500px]">
+                    <div class="max-w-md">
+                        <img src="https://glovoapp.com/_next/static/media/download-icon.475cc763.svg" alt=""
+                            class="mx-auto mb-8 w-20">
+                        <h3 class="text-4xl md:text-5xl font-extrabold text-gray-900 mb-4"> Download the app</h3>
+                        <p class="text-gray-600 text-lg mb-10">Order anything and track it in real time with the Glovo
+                            app.</p>
+                        <div class="flex justify-center gap-6">
+                            <img src="https://glovoapp.com/_next/static/media/ios-button.33217f86.svg" alt="App Store"
+                                class="h-12">
+                            <img src="https://glovoapp.com/_next/static/media/google-button.4b60c502.svg"
+                                alt="Google Play" class="h-12">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="relative overflow-hidden pt-20">
+        <div class="absolute bottom-0 left-0 w-full">
+            <svg viewBox="0 0 1440 120" class="w-full">
+                <path fill="white"
+                    d="M0,64L60,69.3C120,75,240,85,360,85.3C480,85,600,75,720,64C840,53,960,43,1080,48C1200,53,1320,75,1380,85.3L1440,96V120H0Z">
+                </path>
+            </svg>
+        </div>
+        <div class="relative  md:bg-[url(https://glovoapp.com/_next/static/media/wave-desktop.5707b22c.svg)] md:h-[80%] bg-[url(https://glovoapp.com/_next/static/media/wave-mobile.b457d24d.svg)]">
+            <img src="https://glovoapp.com/_next/static/media/hands.1b6e6913.svg" alt="Hands"
+                class="mx-auto w-30  md:w-24">
+
+        </div>
+        <div class=" py-8 bg-gradient-to-b from-[#e0f0ed] to-white">
+            <div class="max-w-6xl mx-auto text-center space-y-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-gray-900">
+                    Let’s do it together
+                </h2>
+                <div class="grid gap-12 md:grid-cols-3">
+                    <div class="p-8 flex flex-col items-center text-center space-y-4">
+                        <img src="https://glovoapp.com/_next/static/media/rider-blob.814d824f.png" alt="Become a rider"
+                            class="w-48">
+                        <p class="text-xl font-semibold">Become a rider</p>
+                        <p class="text-gray-600 text-sm max-w-xs">Enjoy flexibility, freedom and competitive earnings by
+                            delivering through Glovo. </p>
+                        <a href="https://riderhub.glovoapp.com/NG">
+                            <button
+                                class="bg-[#00a082] hover:bg-[#008f74] text-white px-6 py-3 rounded-full font-semibold transition">
+                                Register here
+                            </button>
+                        </a>
+                    </div>
+                    <div class="p-8 flex flex-col items-center text-center space-y-4">
+                        <img src="https://glovoapp.com/_next/static/media/partners-blob.d648b664.png"
+                            alt="Become a partner" class="w-48">
+                        <p class="text-xl font-semibold">Become a partner</p>
+                        <p class="text-gray-600 text-sm max-w-xs">
+                            Grow with Glovo! Our technology and user base can help you boost sales.
+                        </p>
+                        <a href="https://sell.glovoapp.com">
+                            <button
+                                class="bg-[#00a082] hover:bg-[#008f74] text-white px-6 py-3 rounded-full font-semibold transition">
+                                Register here
+                            </button>
+                        </a>
+                    </div>
+                    <div class="p-8 flex flex-col items-center text-center space-y-4">
+                        <img src="https://glovoapp.com/_next/static/media/careers-blob.69ed0155.png" alt="Careers"
+                            class="w-48">
+                        <p class="text-xl font-semibold">Careers</p>
+                        <p class="text-gray-600 text-sm max-w-xs">
+                            Ready for an exciting new challenge? If you're ambitious and love teamwork, join us!
+                        </p>
+                        <a href="https://jobs.glovoapp.com">
+                            <button
+                                class="bg-[#00a082] hover:bg-[#008f74] text-white px-6 py-3 rounded-full font-semibold transition">
+                                Register here
+                            </button>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <footer class="bg-black text-white  relative ">
+        </div>
+        <div class="max-w-full mx-auto px-6">
+            <div class="mb-12 flex justify-left md:justify-start border-b border-gray-100 pt-16  pb-6 ">
+                <svg width="171" height="56" viewBox="0 0 171 56" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <g>
+                        <g class="MainLogo_pintxo-logo__logotype__main--primary__XiNn4">
+                            <path
+                                d="M41.641 18.6392C41.641 16.8276 43.0516 15.3779 44.9066 15.3779C46.7606 15.3779 48.2122 16.8276 48.2122 18.6392V52.335C48.2122 54.1867 46.7606 55.5963 44.9066 55.5963C43.0926 55.5963 41.641 54.1876 41.641 52.335V18.6392Z"
+                                fill="#009E81"></path>
+                            <path
+                                d="M0 36.4334V36.3125C0 25.6847 8.14298 16.6666 19.6317 16.6666C25.356 16.6666 29.1452 18.0353 32.612 20.5318C33.2567 21.0147 33.9825 21.9405 33.9825 23.2292C33.9825 25.0408 32.5309 26.5305 30.6769 26.5305C29.7899 26.5305 29.1452 26.1685 28.6206 25.7656C26.1619 23.994 23.501 22.7863 19.3894 22.7863C12.3757 22.7863 7.05383 28.946 7.05383 36.1924V36.3134C7.05383 44.1237 12.2135 49.8805 19.9941 49.8805C23.582 49.8805 26.8467 48.7537 29.1852 47.0221V39.8966H21.6469C20.0342 39.8966 18.6636 38.6489 18.6636 36.9982C18.6636 35.3876 20.0342 34.0598 21.6469 34.0598H32.2486C34.1437 34.0598 35.6344 35.5095 35.6344 37.4411V47.586C35.6344 49.4785 34.8685 50.8472 33.2968 51.8131C30.0312 53.9866 25.4762 55.9592 19.7519 55.9592C7.86068 55.9592 0 47.505 0 36.4334Z"
+                                fill="#009E81"></path>
+                            <path fill-rule="evenodd" clip-rule="evenodd"
+                                d="M53.3319 41.0234V41.1443C53.3319 49.2757 59.781 55.9592 68.5287 56.0001C77.3974 56.0001 83.9277 49.1966 83.9277 41.0643V40.9434C83.9277 32.7302 77.4776 26.0476 68.6498 26.0476C59.8621 26.0476 53.3319 32.8111 53.3319 41.0234ZM77.3574 41.0234V41.1443C77.3574 46.0953 73.9707 50.2024 68.6107 50.2434C63.491 50.2434 59.863 46.0563 59.863 41.0643V40.9434C59.863 35.9505 63.2488 31.8043 68.5296 31.8043C73.7294 31.8043 77.3574 35.9914 77.3574 41.0234Z"
+                                fill="#009E81"></path>
+                            <path
+                                d="M100.375 55.8783H100.052C98.2384 55.8783 97.0692 54.7515 96.3033 52.9799L86.7497 31.0795C86.7403 31.0512 86.7307 31.0226 86.721 30.9938L86.7202 30.9913C86.565 30.5286 86.3873 29.9987 86.3873 29.4689C86.3873 27.8583 87.8389 26.3286 89.6529 26.3286C91.4669 26.3286 92.3539 27.3753 92.9185 28.704L100.296 47.706L107.794 28.5831C108.277 27.4563 109.164 26.2886 110.898 26.2886C112.712 26.2886 114.123 27.6573 114.123 29.4289C114.123 30.0327 113.922 30.6766 113.76 30.9986L104.126 52.9799C103.358 54.6705 102.149 55.8783 100.375 55.8783Z"
+                                fill="#009E81"></path>
+                            <path fill-rule="evenodd" clip-rule="evenodd"
+                                d="M116.459 41.0234V41.1443C116.459 49.2757 122.949 55.9592 131.696 56.0001C140.565 56.0001 147.095 49.1966 147.095 41.0643V40.9434C147.095 32.7302 140.645 26.0476 131.818 26.0476C122.989 26.0476 116.459 32.8111 116.459 41.0234ZM140.525 41.0234V41.1443C140.525 46.0953 137.138 50.2024 131.778 50.2434C126.659 50.2434 123.031 46.0563 123.031 41.0643V40.9434C123.031 35.9505 126.417 31.8043 131.697 31.8043C136.897 31.8043 140.525 35.9914 140.525 41.0234Z"
+                                fill="#009E81"></path>
+                        </g>
+                        <g class="MainLogo_pintxo-logo__symbol__main--primary__eNpqf ">
+                            <path fill-rule="evenodd" clip-rule="evenodd"
+                                d="M145.16 12.9232C145.16 5.79679 150.966 0 158.1 0C165.235 0 171.04 5.79679 171 12.9232C171 15.6206 170.194 18.2371 168.581 20.4516L168.259 20.9345L161.526 30.4355C161.526 30.4355 160.68 31.7642 158.906 31.7642H157.294C155.48 31.7642 154.674 30.4355 154.674 30.4355L147.941 20.9345L147.579 20.4516C146.007 18.2371 145.16 15.6206 145.16 12.9232ZM163.059 17.1903L163.421 16.7074C164.227 15.5797 164.671 14.2919 164.671 12.8832C164.671 9.25998 161.728 6.32158 158.1 6.32158C154.472 6.32158 151.53 9.25998 151.53 12.8832C151.53 14.2519 151.974 15.5806 152.78 16.7074L153.142 17.2303L158.1 24.1949L163.059 17.1903Z"
+                                fill="#FFCD1A"></path>
+                            <path
+                                d="M158.06 34.0187C156.004 34.0187 154.472 35.5884 154.472 37.561C154.472 39.4526 156.004 41.0232 158.02 41.0632C160.117 41.0632 161.648 39.4936 161.648 37.561V37.521C161.648 35.5884 160.117 34.0187 158.06 34.0187Z"
+                                fill="#FFCD1A"></path>
+                        </g>
+                    </g>
+                </svg>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-10 text-sm text-center text-left md:text-center">
+                <div>
+                    <h1 class="font-extrabold mb-4">Let’s do it together</h1>
+                    <ul class="space-y-2 text-gray-300 font-bold">
+                        <li><a href="https://jobs.glovoapp.com" class="hover:text-white">Careers</a></li>
+                        <li><a href="https://sell.glovoapp.com" class="hover:text-white">Glovo for Partners</a>
+                        </li>
+                        <li><a href="https://riderhub.glovoapp.com/" class="hover:text-white">Couriers</a></li>
+                        <li><a href="https://business.glovoapp.com" class="hover:text-white">Glovo Business</a>
+                        </li>
+                    </ul>
+                </div>
+                <div>
+                    <h1 class="font-extrabold mb-4">Links of interest</h1>
+                    <ul class="space-y-2 text-gray-300 font-bold">
+                        <li><a href="#" class="hover:text-white">About us</a></li>
+                        <li><a href="#" class="hover:text-white">FAQ</a></li>
+                        <li><a href="#" class="hover:text-white">Glovo Prime</a></li>
+                        <li><a href="#" class="hover:text-white">Blog</a></li>
+                        <li><a href="#" class="hover:text-white">Contact us</a></li>
+                        <li><a href="#" class="hover:text-white">Security</a></li>
+                        <li><a href="#" class="hover:text-white">Log in</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="font-extrabold mb-4">Follow us</h3>
+                    <ul class="space-y-2 text-gray-300 font-bold">
+                        <li><a href="#" class="hover:text-white">Instagram</a></li>
+                        <li><a href="#" class="hover:text-white">TikTok</a></li>
+                    </ul>
+                </div>
+                <div class="text-left md:tect-center">
+                    <div class="">
+                        <img src="https://glovoapp.com/images/app_store/download-button-new.svg" class="h-10 mb-4"
+                            alt="">
+                        <img src="https://glovoapp.com/images/google_play/download-button-new.svg" class="h-10 mb-4"
+                            alt="">
+                    </div>
+                    <ul class=" text-gray-300 space-y-2 font-bold">
+                        <li><a href="#" class="hover:text-white">Terms & Conditions</a></li>
+                        <li><a href="#" class="hover:text-white">Privacy Policy</a></li>
+                        <li><a href="#" class="hover:text-white">Cookies Policy</a></li>
+                        <li><a href="#" class="hover:text-white">Compliance</a></li>
+                        <li><a href="#" class="hover:text-white">Configure cookies</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="mt-16  pt-10 text-lrft hidden md:block">
+                <h3 class="font-semibold mb-4">Top categories: Nigeria</h3>
+                <div class="flex flex-wrap justify-left gap-4 text-gray-300 text-sm">
+                    <a href="#" class="hover:text-white">Breakfast</a>
+                    <a href="#" class="hover:text-white">Burgers</a>
+                    <a href="#" class="hover:text-white">Healthy</a>
+                    <a href="#" class="hover:text-white">Indian</a>
+                    <a href="#" class="hover:text-white">Nigerian</a>
+                    <a href="#" class="hover:text-white">Pastries</a>
+                    <a href="#" class="hover:text-white">Pizza</a>
+                    <a href="#" class="hover:text-white">Sushi</a>
+                </div>
+                <a href="#" class="block mt-6 font-semibold text-[#00a082] hover:underline">
+                    All categories
+                </a>
+            </div>
+            <div class="mt-10 pb-10 flex justify-left">
+                <select class="bg-black border border-gray-500 rounded px-4 py-2 text-sm text-white">
+                    <option>English</option>
+                    <option>Français</option>
+                    <option>Español</option>
+                </select>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
